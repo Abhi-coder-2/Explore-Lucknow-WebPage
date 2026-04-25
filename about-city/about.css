@@ -1,0 +1,165 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body ,html {
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+/* navbar style starts here */
+  .navbar {
+    background: linear-gradient(90deg, #20a7c5, #3f2b96); /* Indigo to Aqua */
+  }
+  nav{
+    width: 100%;
+    position: fixed !important;
+  }
+
+  .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+  }
+
+  .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    /* padding: 8px 12px; */
+    text-shadow: 1px 1px 1px black;
+    font-size: 1rem !important;
+  }
+
+  .nav-link:hover {
+    color: #00ffe7 !important;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar-toggler {
+    border: none;
+    background-color: #ffffff;
+    border-radius: 5px;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+  /* css add */
+  .login{
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+    /* background-color: #00d2ff; */
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    border: 1px solid white;
+    padding: .1rem .3rem;
+  }
+
+  .fa-user{
+    font-size: .9rem;
+  }
+  .login:hover{
+    background-color: white;
+    color: rgb(10, 7, 156);
+  }
+   .login:hover .fa-user{
+    color: rgb(43, 5, 209) !important;
+  }
+  
+  .nav-login{
+     background-color: transparent; 
+    display: flex;
+    align-items: center;
+  }
+  @media (max-width: 768px) {
+   
+    .nav-login{
+      margin-left: 4.7rem;
+      margin-top: .7rem;
+    }
+    .navbar-toggler{
+      background-color: antiquewhite !important;
+
+    }
+  }
+  #navbarModern{
+    text-align: center;
+    /* display: flex;
+    justify-content: center; */ 
+  }
+  /* navbar style starts here */
+  
+  /* about section style */
+  
+  .about-section{
+    background: linear-gradient(rgba(58, 123, 213, 0.3), rgba(0, 210, 255, 0.2));
+    padding-top: 5rem !important;
+    
+  }
+  .about-outer{
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-family: sans-serif;
+  }
+  .about h4{
+    font-weight: bold;
+  }
+  .about{
+    width: 35rem;
+  }
+  .para-inner{
+    color: black; font-family: sans-serif; font-size: 1rem;
+  }
+  .card-height{
+    width: 25rem;
+    
+   
+    
+  }
+  .card-img-top{
+     box-shadow: 0px 0px 7px black;
+ 
+    
+  }
+  .card-border-left{
+    border-left: 6px solid #3f2b96 !important; 
+    padding-left: 1rem;
+    border-radius: 20px;
+  }
+  /* about section how lko became lko */
+  .lko-b-lko{
+    background: linear-gradient(rgba(0, 210, 255, 0.2));
+    font-family: sans-serif;
+  }
+  .lko-b-lko  h3{
+    font-size: 1.5rem;
+
+  }
+  .lko-b-lko p{
+    font-size: 1rem;
+  }
+  
+  
+  /* footer style starts here */
+
+  footer a:hover {
+    text-decoration: underline !important;
+    color: #ffc107; /* Bootstrap warning color */
+  }
+  .footer-bg{
+    background: linear-gradient(90deg, #20a7c5, #3f2b96) !important;
+  }
+
+
+   /* footer style ends here */
+  

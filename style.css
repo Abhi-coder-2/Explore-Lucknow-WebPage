@@ -1,0 +1,283 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body ,html {
+    /* font-family: "Poppins", sans-serif; */
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    
+  }
+/* navbar style starts here */
+  .navbar {
+    background: linear-gradient(90deg, #20a7c5, #3f2b96); /* Indigo to Aqua */
+    
+  }
+  nav{
+    width: 100%;
+    position: fixed !important;
+    z-index: 10 ;
+   
+  }
+  
+
+  .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    /* line-height:  30px; */
+    text-shadow: .8px .8px .8px black;
+  }
+
+  .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    padding: 8px 12px;
+    text-shadow: 1px 1px 1px black;
+    font-size: 1rem !important;
+  }
+
+  .nav-link:hover {
+    color: #00ffe7 !important;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar-toggler {
+    border: none;
+   background-color: #ffffff;
+   
+    border-radius: 5px;
+  }
+  
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+  #navbarModern{
+    text-align: center;
+    /* display: flex;
+    justify-content: center; */ 
+  }
+  .login{
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+    /* background-color: #00d2ff; */
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    border: 1px solid white;
+    padding: .1rem .3rem;
+  }
+
+  .fa-user{
+    font-size: .9rem;
+  }
+  .login:hover{
+    background-color: white;
+    color: rgb(10, 7, 156);
+  }
+   .login:hover .fa-user{
+    color: rgb(43, 5, 209) !important;
+  }
+  
+  .nav-login{
+     background-color: transparent; 
+    display: flex;
+    align-items: center;
+  }
+  /* navbar style ends here */
+  /* hero section stye starts here */
+
+   .hero-section {
+    height: 95vh;
+    width: 100vw;
+    background: linear-gradient(rgba(58, 123, 213, 0.4), rgba(0, 210, 255, 0.4)),
+      url("images/Rumi_Darwaza_hero.jpg") no-repeat center center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+    margin: 20px 0;
+    color: #ffffff;
+    text-shadow: 1px 1px 1px black;
+    background-color: rgba(255, 255, 255, 0.2);
+
+  }
+
+  .btn-discover {
+    background: #00d2ff;
+    background: linear-gradient(to right, rgb(0, 210, 255), rgb(58, 123, 213));
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 12px 28px;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-discover:hover {
+    background: linear-gradient(to right, #3a7bd5, #00d2ff);
+    transform: scale(1.05);
+    text-shadow: 1px 1px 1px rgb(0, 0, 0);
+  }
+  .text-shadow{
+    text-shadow: 1px 1px 1px rgb(255, 255, 255);
+
+  }
+
+  @media (max-width: 768px) {
+    .hero-content h1 {
+      font-size: 2.2rem;
+    }
+    .nav-login{
+      width: 80%;
+     display: flex;
+     justify-content: center;
+     
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+    }
+    .navbar-toggler{
+      background-color: antiquewhite !important;
+
+    }
+    .hero-content h1{
+      font-size: 1.5rem;
+    }
+  }
+  @media (max-width: 360px) {
+     .nav-login{
+     margin-right: rem;
+      margin-top: .7rem;
+     
+    }
+
+  }
+   @media (max-width: 320px) {
+     .nav-login{
+      /* margin-left: 2.5rem; */
+      margin-top: .7rem;
+     
+    }
+
+  }
+   @media (max-width: 414px) {
+     .nav-login{
+      /* margin-left: 5.5rem; */
+      margin-top: .7rem;
+     
+    }
+
+  }
+   @media (max-width: 390px) {
+     .nav-login{
+      /* margin-left: 4.5rem; */
+      margin-top: .7rem;
+     
+    }
+
+  }
+   @media (max-width: 834px) {
+     .nav-login{
+      /* margin-left: 15rem; */
+      margin-top: .7rem;
+    }
+    
+
+  }
+  /* about section style */
+  
+  .about-section{
+    background: linear-gradient(rgba(58, 123, 213, 0.3), rgba(0, 210, 255, 0.2));
+    
+  }
+
+  .about-outer{
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  
+  .about{
+    width: 35rem;
+  }
+  .card-height{
+    width: 25rem;
+    
+   
+    
+  }
+  .card-img-top{
+     box-shadow: 0px 0px 7px black;
+ 
+    
+  }
+  .card-border-left{
+    border-left: 5px solid #3f2b96 !important; 
+    padding-left: 1rem;
+    border-radius: 20px;
+  }
+  /* image gallery section starts here */
+  .color-bg{  
+    background: linear-gradient( rgba(0, 210, 255, 0.2));
+  }
+  /* faq section style starts here */
+  .accordion-section{
+    background: linear-gradient( rgba(83, 83, 83, 0.2));
+
+  }
+  .bg-col-faq{
+      /* background: linear-gradient(to right,  #cabffa,#b3ceec) ;*/
+      border: .5px solid rgb(255, 255, 255) !important; 
+     
+
+  }
+ .accordion-button:active {
+  outline: none !important;
+}
+  .accordion-body{
+    background-color: #e6e3e3;
+    color: rgb(0, 0, 0);
+    /* text-shadow: 1px 1px 1px rgb(102, 102, 102); */
+  }
+  .text-light{
+    text-shadow: 1px 1px 1px black;
+  }
+  
+  
+  /* footer style starts here */
+
+  footer a:hover {
+    text-decoration: underline !important;
+    color: #ffc107; /* Bootstrap warning color */
+  }
+  .footer-bg{
+    background: linear-gradient(90deg, #20a7c5, #3f2b96) !important;
+  }
+
+
+   /* footer style ends here */
+  

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Top | Places</title>
+    <link rel="stylesheet" href="T-style.css" />
+    <!-- nav links -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- js -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+    <!-- nav links ends here -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: linear-gradient(
+          rgba(58, 123, 213, 0.3),
+          rgba(0, 210, 255, 0.2)
+        );
+      }
+      .card {
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        padding: 0.5rem;
+        width: 22rem;
+        background: linear-gradient(
+          rgba(58, 123, 213, 0.4),
+          rgba(0, 210, 255, 0.4)
+        );
+      }
+      .category {
+        background: linear-gradient(
+          90deg,
+          rgba(58, 123, 213, 0.5),
+          rgba(37, 226, 240, 0.5)
+        );
+      }
+
+      .card-outer {
+        width: 100%;
+        /* border: 2px solid; */
+        padding: 1rem 2rem 2.5rem 2rem;
+        display: flex;
+        flex-wrap: wrap;
+
+        gap: 2.5rem;
+      }
+      .place-link {
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 1rem;
+        text-transform: uppercase;
+      }
+      .place-link:hover {
+        color: brown;
+      }
+      .category {
+        background-color: rgb(232, 235, 233);
+        font-size: 0.8rem;
+      }
+      .card-text {
+        font-size: 0.82rem;
+      }
+      .navbar-brand {
+        text-shadow: 1px 1px 1px black;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="fluid-container p-0">
+        <nav class="navbar navbar-expand-lg shadow">
+          <div class="container">
+            <a class="navbar-brand" href="#">ExploreLucknow</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarModern"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarModern">
+              <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" href="/index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/about-city/about.html"
+                    >About City</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Top Places</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/local-food/food.html"
+                    >Local Food</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/image-gallery/gallery.html"
+                    >Gallery</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/contact/contact.html">Contact</a>
+                </li>
+                <!-- login secction nav starts  -->
+
+                <li class="nav-item nav-login">
+                  <a
+                    class="login"
+                    href="/login-page/login.html"
+                    style="margin-left: 5rem"
+                    ><i class="fa-solid fa-user" style="color: #ffffff"></i> Log
+                    In</a
+                  >
+                </li>
+                <!-- login secction nav ends -->
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </section>
+    <!-- nav-section ends here -->
+    <div>
+      <h1
+        class="tourist-head"
+        style="font-size: 2rem; margin: 2rem 0rem 2rem 0rem; font-weight: bold"
+      >
+        Tourist Places
+      </h1>
+      <div class="card-outer">
+        <!-- card-1-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://en.wikipedia.org/wiki/La_Martini%C3%A8re_College,_Lucknow"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/la-martin-college.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/La_Martini%C3%A8re_College,_Lucknow"
+              target="_blank"
+              ><p>La Martiniere College Lucknow</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              La Martiniere College Lucknow The palace Constantia has stood for
+              two centuries and a quarter on the west bank of…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-1-ends-here -->
+        <!-- card-2-starts-here -->
+
+        <div class="card border-0 card-shadow">
+          <a href="https://en.wikipedia.org/wiki/Nadan_Mahal" target="_blank">
+            <img
+              src="/Tourist-places/images/nadan-mahal.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Nadan_Mahal"
+              target="_blank"
+              ><p>NADAN MAHAL</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              NADAN MAHAL In the enchanting thoroughfares of Old Lucknow, within
+              the storied Yahiyaganj precinct, stands the majestic Nadan Mahal,
+              a…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-2-ends-here -->
+        <!-- card-3-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a href="https://en.wikipedia.org/wiki/Sikandar_Bagh" target="_blank">
+            <img
+              src="/Tourist-places/images/sikandar bagh.jpeg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Sikandar_Bagh"
+              target="_blank"
+              ><p>SIKANDAR BAGH</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              SIKANDAR BAGH Historic Sikanderbagh, a testament to the rich
+              culture of Lucknow stands at a throughfare of Lucknow- Hazratganj,
+              in…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-3-ends-here -->
+        <!-- card-4-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://en.wikipedia.org/wiki/All_Saints_Garrison_Church,_Lucknow"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/all-saint.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/All_Saints_Garrison_Church,_Lucknow"
+              target="_blank"
+              ><p>All Saints Garrison Church</p></a
+            >
+            <p class="category"><strong>Category</strong> > Religious</p>
+            <p class="card-text">
+              All Saints Garrison Church, Lucknow Cantonment “Whosoever thou art
+              that enterest this church, leave it not without one Prayer to…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-4-ends-here -->
+        <!-- card-5-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://lucknow.nic.in/tourist-place/hanuman-mandir-aliganj/"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/hanuman-mandil-aliganj.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://lucknow.nic.in/tourist-place/hanuman-mandir-aliganj/"
+              target="_blank"
+              ><p>Hanuman Mandir Aliganj</p></a
+            >
+            <p class="category"><strong>Category</strong> > Religious</p>
+            <p class="card-text">
+              Nestled in the historic heart of Lucknow’s Aliganj stands the
+              revered Hanuman Temple, a testament to the enduring legacy of…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-6-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://lucknow.nic.in/tourist-place/maqbara-saadat-ali-khan/"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/maqbara.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://lucknow.nic.in/tourist-place/maqbara-saadat-ali-khan/"
+              target="_blank"
+              ><p>maqbara sadat ali khan</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              MAQBARA SAADAT ALI KHAN In the splendid and beautiful environs of
+              Qaiserbagh stand three centrally protected monuments in one
+              campus,…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-7-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a href="https://en.wikipedia.org/wiki/Bara_Imambara" target="_blank">
+            <img
+              src="/Tourist-places/images/imambada.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Bara_Imambara"
+              target="_blank"
+              ><p>bara imambada</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              Nestled in the heart of Lucknow’s vibrant Hazratganj, the majestic
+              Sibtainabad Imambada, the “Mausoleum of King Amjad Ali Shah”
+              stands…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-8-starts-here -->
+        <div class="card border-0 card-shadow" data-aos="zoom-in">
+          <a
+            href="https://en.wikipedia.org/wiki/Bibiyapur_Kothi "
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/bibiyapur-kothi.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Bibiyapur_Kothi "
+              target="_blank"
+              ><p>bibiyapur kothi</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              Bibiyapur Kothi In the erstwhile realm of Awadh, nestled on the
+              right bank of the Gomti River, lies the Bibiyapur…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-8-ends-here -->
+        <!-- card-9-starts-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://en.wikipedia.org/wiki/Dilkusha_Kothi"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/dilkusha-palace.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Dilkusha_Kothi"
+              target="_blank"
+              ><p>dilkusha palace</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              DILKUSHA PALACE Dilkusha In the lush expanse of Lucknow, south of
+              the esteemed La Martiniere College,…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-9 ends here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://en.wikipedia.org/wiki/Chota_Imambara"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/chhota-imambada.jpg"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Chota_Imambara"
+              target="_blank"
+              ><p>chhota imambada</p></a
+            >
+            <p class="category"><strong>Category</strong> > Historic</p>
+            <p class="card-text">
+              CHHOTA IMAMBADA The Husainabad Imambada is a breathtaking
+              architectural masterpiece commissioned by Mohammad Ali Shah, the
+              third King of Oudh…
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-10-ends-here -->
+        <div class="card border-0 card-shadow">
+          <a
+            href="https://en.wikipedia.org/wiki/Ambedkar_Memorial_Park"
+            target="_blank"
+          >
+            <img
+              src="/Tourist-places/images/ambedkar-park.png"
+              class="card-img-top"
+              alt="..."
+          /></a>
+          <div class="card-body">
+            <a
+              class="place-link"
+              href="https://en.wikipedia.org/wiki/Ambedkar_Memorial_Park"
+              target="_blank"
+              ><p>Ambedkar Memorial Park</p></a
+            >
+            <p class="category"><strong>Category</strong> > Memorial</p>
+            <p class="card-text">
+              Ambedkar Memorial Park in Lucknow is a cultural landmark built in
+              2008 to honor Dr. B.R. Ambedkar and other social reformers. It
+              symbolizes justice, equality, and social transformation through
+              grand architecture and statues.
+            </p>
+          </div>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""
+              ><i class="fa-brands fa-x-twitter" style="color: #000000"></i
+            ></a>
+            <a href=""
+              ><i class="fa-brands fa-instagram" style="color: #ec096b"></i
+            ></a>
+          </div>
+        </div>
+        <!-- card-11-ends-here -->
+      </div>
+    </div>
+    <!-- footer section starts here -->
+    <section>
+      <!-- Footer Section -->
+      <footer class="bg-primary text-white pt-4 pb-2 footer-bg">
+        <div class="container">
+          <div class="row text-center text-md-left">
+            <!-- Website Info -->
+            <div class="col-md-4 mb-3">
+              <h5 class="mb-3">ExploreLucknow</h5>
+              <p>
+                Explore the culture, history, and beauty of the city with our
+                comprehensive guide to top places, local food, and more.
+              </p>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="col-md-4 mb-3">
+              <h5 class="mb-3">Quick Links</h5>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="/index.html" class="text-white text-decoration-none"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/about-city/about.html"
+                    class="text-white text-decoration-none"
+                    >About City</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Tourist-places/T-places.html"
+                    class="text-white text-decoration-none"
+                    >Top Places</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/image-gallery/gallery.html"
+                    class="text-white text-decoration-none"
+                    >Gallery</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/local-food/food.html"
+                    class="text-white text-decoration-none"
+                    >Local Food</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/contact/contact.html"
+                    class="text-white text-decoration-none"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Social Media or Contact -->
+            <div class="col-md-4 mb-3">
+              <h5 class="mb-3">Connect With Us</h5>
+              <a href="#" class="text-white me-3"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+              <a href="#" class="text-white"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+
+          <div class="text-center mt-3">
+            <p class="mb-0">&copy; 2025 ExploreLucknow. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- footer section ends here -->
+  </body>
+</html>

@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background: linear-gradient(rgba(58, 123, 213, 0.3), rgba(0, 210, 255, 0.2));
+    
+}
+.tourist-head{
+  text-align: center;
+  /* margin-top: 30px; */
+  /* color: rgb(255, 255, 255); */
+  /* text-shadow: 2px 2px 2px rgb(61, 60, 60); */
+  /* background-color: rgb(128, 128, 192); */
+}
+.card {
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        padding: .5rem;
+        width: 22rem;
+        background: linear-gradient(rgba(58, 123, 213, 0.4), rgba(0, 210, 255, 0.4));
+    
+      }
+      .category{ background: linear-gradient(90deg, rgba(58, 123, 213, 0.5), rgba(37, 226, 240, 0.5));
+
+      }
+      
+ .card-outer{
+          width: 100%;
+          /* border: 2px solid; */
+          padding: 2.5rem;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          
+          gap: 2.5rem;
+      }
+      .place-link{
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 1.rem;
+        text-transform: uppercase;
+
+      }
+      .place-link:hover{
+        color: brown    ;
+      }
+      .category{
+        background-color: rgb(232, 235, 233);
+        font-size: .8rem;
+      }
+      /*! card hover transition starts here */
+      .card-text{
+        font-size: .82rem;
+      }
+
+      .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+ /*! card hover transition ends here */
+/* navbar style starts here */
+  .navbar {
+    background: linear-gradient(90deg, #20a7c5, #3f2b96); /*? nav bg Indigo to Aqua */
+  }
+
+  .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+  }
+
+  .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    /* padding: 8px 12px; */
+    text-shadow: 1px 1px 1px black;
+    font-size: 1rem !important;
+  }
+
+  .nav-link:hover {
+    color: #00ffe7 !important;
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar-toggler {
+    border: none;
+    background-color: #ffffff;
+    border-radius: 5px;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+  /* css add */
+  .login{
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+    /* background-color: #00d2ff; */
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 6px;
+    margin-left: 10px;
+    border: 1px solid white;
+    padding: .1rem .3rem;
+  }
+
+  .fa-user{
+    font-size: .9rem;
+  }
+  .login:hover{
+    background-color: white;
+    color: rgb(10, 7, 156);
+  }
+   .login:hover .fa-user{
+    color: rgb(43, 5, 209) !important;
+  }
+  
+  .nav-login{
+     background-color: transparent; 
+    display: flex;
+    align-items: center;
+  }
+   @media (max-width: 768px) {
+   
+    .nav-login{
+      margin-left: 4.7rem;
+      margin-top: .7rem;
+    }
+
+    .navbar-toggler{
+      background-color: antiquewhite !important;
+
+    }
+  }
+  #navbarModern{
+    text-align: center;
+    /* display: flex;
+    justify-content: center; */ 
+  }
+  /* navbar style ends here */
+   /* footer style starts here */
+
+  footer a:hover {
+    text-decoration: underline;
+    color: #ffc107; /* Bootstrap warning color */
+  }
+  .footer-bg{
+    background: linear-gradient(90deg, #20a7c5, #3f2b96) !important;
+  }
+
+
+   /* footer style ends here */
+
+      
